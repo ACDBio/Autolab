@@ -1,7 +1,5 @@
 # Autolab — Open-Source ESP32 Thermal Control, Cooling Loop & Melting-Point Rig
 
-> **Note on naming:** `CURSYS_` and `ESP32_MS_Cooling_Automation_...` are legacy filename prefixes retained in the firmware and Android app files. The project is named **Autolab**.
-
 Autolab is an open-source, DIY thermal control and analytical setup built around an ESP32. It drives a liquid cooling loop (reservoir barrel → PWM radiator → cooled return), an SSR/PWM melting-point heater stage (MPA Device), and a motorized stirrer, while logging multi-sensor temperatures to an SD card and streaming JSON telemetry over Bluetooth Classic to an Android app.
 
 It started as a custom lab rig for condenser cooling and melting-point measurements, and is shared here as a modular, hackable hardware/software base for DIY lab automation.
