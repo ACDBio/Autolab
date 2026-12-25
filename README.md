@@ -348,6 +348,25 @@ The Android app is a dark-themed Bluetooth SPP dashboard. Source (`.aia`), bundl
 - **Legacy prefixes:** `CURSYS_` and `ESP32_MS_Cooling_Automation_...` are kept so existing links/builds do not break.
 
 ---
+## Recorded Run: Ethanol Distillation (`templog_ethanol.txt`)
+
+![Temperature vs. Time (Experiment 0)](Experiment0_plot.png)
+
+### Run Summary (`expID = 0`)
+
+- **Log:** `templog_ethanol.txt` (JSON Lines, ~1 Hz).
+- **Version note:** Recorded with an earlier two-sensor firmware/app version (before `thermotemp`, `heaterState`, and MPA/PT100 fields were added).
+- **Sensors:**
+  - `Sensor 1 (onetemp)` — DS18B20 #1 on the condenser / vapor line.
+  - `Sensor 2 (twotemp)` — DS18B20 #2 in the cooling reservoir barrel.
+- **Cooling control:** fan in auto mode (`manualMode = 0`), `thresholdLow = 15.0 °C`, `thresholdHigh = 30.0 °C`, `fanPwmMin = 10`, `fanPwmMax = 100`, giving `pwmValue = 46`.
+- **Observed behavior:**
+  - Before heating (~55–59.5 min): both sensors near ambient (`onetemp ≈ 22.6 °C`, `twotemp ≈ 21.8 °C`).
+  - Heating / distillation onset (~59.5–63.2 min): `onetemp` rises sharply to `98.44 °C` (while `twotemp = 21.87 °C` at 63.2 min).
+  - Plateau (~63–73+ min): `onetemp` holds around `98–99 °C`; reservoir temperature `twotemp` stays flat around `21.8 °C`, confirming the cooling loop maintains a stable cold side during boiling.
+
+Analysis notebook: `Templog_proc.ipynb`.
+
 
 ## Repository Structure
 
