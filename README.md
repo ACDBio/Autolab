@@ -348,7 +348,7 @@ The Android app is a dark-themed Bluetooth SPP dashboard. Source (`.aia`), bundl
 - **Legacy prefixes:** `CURSYS_` and `ESP32_MS_Cooling_Automation_...` are kept so existing links/builds do not break.
 
 ---
-## Recorded Run: Ethanol Distillation (`templog_ethanol.txt`)
+## Recorded Run: Water evaporation
 
 ![Temperature vs. Time (Experiment 0)](Experiment0_plot.png)
 
